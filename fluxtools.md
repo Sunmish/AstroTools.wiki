@@ -2,3 +2,5 @@
 * simple source-finding and measuring,
 * measure flux within various apertures,
 * estimate flux limits?
+
+For now see:[https://github.com/Sunmish/Witchwood](https://github.com/Sunmish/Witchwood).
