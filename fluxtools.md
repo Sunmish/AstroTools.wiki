@@ -1,10 +1,12 @@
 `fluxtools.py` __will__ be a module to do common flux-measuring tasks with radio images. Including, but not limited to:
 
 * `measure_forest`: simple source-finding and measuring, returning a catalogue of sources and properties,
-* measure flux within various apertures,
-* estimate flux limits?
+* `measure_tree`: use `measure_forest` to return a catalogue and use `astropy` cross-matching to find source nearest to input coordinates. This is the intended use of this source-finding.
+* `measure_aperture`: measure flux density within a circular aperture above given rms value/s,
+* `measure_region`: measure flux density within polygon region specified by a DS9.reg file, a Kvis.ann file, or a list of polygon vertices, above given rms value/s? 
+* estimate flux limits from rms maps? Possibly in the future!
 
-For now see: [https://github.com/Sunmish/Witchwood](https://github.com/Sunmish/Witchwood).
+Mostly ported from: [https://github.com/Sunmish/Witchwood](https://github.com/Sunmish/Witchwood), but improved!
 
 ***
 
